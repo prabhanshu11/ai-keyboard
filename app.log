@@ -1,0 +1,330 @@
+2025-12-02 00:53:32,204 - INFO - Application starting up.
+2025-12-02 00:53:32,204 - INFO - Attempting to load .env file.
+2025-12-02 00:53:32,205 - INFO - Loaded environment variable: OPENAI_API_KEY
+2025-12-02 00:53:32,205 - INFO - Initializing OpenAI client.
+2025-12-02 00:53:32,384 - INFO - OpenAI client initialized.
+2025-12-02 00:53:32,399 - INFO - Application startup complete.
+2025-12-02 00:55:04,350 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:04,351 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:04,351 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:04,351 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:04,352 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:04,352 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:04,352 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:04,352 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:04,353 - DEBUG - Calling on_part_data with data[138:47768]
+2025-12-02 00:55:04,354 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:04,354 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:04,356 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:04,356 - INFO - Saved debug audio to debug_audio/1764617104356_audio.webm
+2025-12-02 00:55:05,539 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617104356_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-44d1aefc-c9b8-4c27-82a9-8d468ccce3e1', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:05,550 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:05,551 - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-12-02 00:55:05,603 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7d64518cf710>
+2025-12-02 00:55:05,603 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7d64525c3ad0> server_hostname='api.openai.com' timeout=5.0
+2025-12-02 00:55:05,648 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7d64517a9e50>
+2025-12-02 00:55:05,648 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:05,649 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:05,649 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:05,678 - DEBUG - send_request_body.complete
+2025-12-02 00:55:05,678 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:07,147 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:07 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'1047'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-7db85f8ff7-szsxj'), (b'x-envoy-upstream-service-time', b'1064'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_6b1de250c1774f42944d11d3c7288d59'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'Set-Cookie', b'__cf_bm=AicchrJgPVfDQOxhHlBe_FbiPg2o8kuCMUPucpaYbIE-1764617107-1.0.1.1-6__TjqP3K3QvZcingPOyfWwAAPCmzPVgT7mC4.05mNWq7zSwWRP8rJML1CD.vcmpUV0lICeRkDo8l6XCcamxVGs0Bld4mzWMX9bb67djbAY; path=/; expires=Mon, 01-Dec-25 19:55:07 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'X-Content-Type-Options', b'nosniff'), (b'Set-Cookie', b'_cfuvid=CjdoJ54xZMANszRcRdbcj6yFryeqtmSqq6FeWRuFDdE-1764617107072-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f7ee7f699a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:07,152 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:07,152 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:07,154 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:07,154 - DEBUG - response_closed.started
+2025-12-02 00:55:07,154 - DEBUG - response_closed.complete
+2025-12-02 00:55:07,155 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers([('date', 'Mon, 01 Dec 2025 19:25:07 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('access-control-expose-headers', 'X-Request-ID'), ('openai-organization', 'user-kr5u3whsljigk22gcwzian0c'), ('openai-processing-ms', '1047'), ('openai-project', 'proj_U72mr17ODP7LpIgkhQQtRQum'), ('openai-version', '2020-10-01'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('via', 'envoy-router-7db85f8ff7-szsxj'), ('x-envoy-upstream-service-time', '1064'), ('x-ratelimit-limit-requests', '500'), ('x-ratelimit-remaining-requests', '499'), ('x-ratelimit-reset-requests', '120ms'), ('x-request-id', 'req_6b1de250c1774f42944d11d3c7288d59'), ('x-openai-proxy-wasm', 'v0.1'), ('cf-cache-status', 'DYNAMIC'), ('set-cookie', '__cf_bm=AicchrJgPVfDQOxhHlBe_FbiPg2o8kuCMUPucpaYbIE-1764617107-1.0.1.1-6__TjqP3K3QvZcingPOyfWwAAPCmzPVgT7mC4.05mNWq7zSwWRP8rJML1CD.vcmpUV0lICeRkDo8l6XCcamxVGs0Bld4mzWMX9bb67djbAY; path=/; expires=Mon, 01-Dec-25 19:55:07 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('x-content-type-options', 'nosniff'), ('set-cookie', '_cfuvid=CjdoJ54xZMANszRcRdbcj6yFryeqtmSqq6FeWRuFDdE-1764617107072-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('server', 'cloudflare'), ('cf-ray', '9a74f7ee7f699a75-NAG'), ('content-encoding', 'gzip'), ('alt-svc', 'h3=":443"; ma=86400')])
+2025-12-02 00:55:07,156 - DEBUG - request_id: req_6b1de250c1774f42944d11d3c7288d59
+2025-12-02 00:55:07,172 - INFO - Successfully generated transcription.
+2025-12-02 00:55:10,198 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:10,198 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:10,199 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:10,199 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:10,199 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:10,199 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:10,200 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:10,200 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:10,200 - DEBUG - Calling on_part_data with data[138:16384]
+2025-12-02 00:55:10,201 - DEBUG - Calling on_part_data with data[0:32350]
+2025-12-02 00:55:10,201 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:10,202 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:10,202 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:10,203 - INFO - Saved debug audio to debug_audio/1764617110203_audio.webm
+2025-12-02 00:55:10,204 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617110203_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-58d4ff88-2ff4-4543-9886-55c840391133', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:10,207 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:10,208 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:10,209 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:10,209 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:10,211 - DEBUG - send_request_body.complete
+2025-12-02 00:55:10,211 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:11,113 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:11 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'530'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-7db85f8ff7-w9hqh'), (b'x-envoy-upstream-service-time', b'545'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_d2cbb75edb6a45bc806c33b58ee4a39b'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f80af9b79a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:11,114 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:11,115 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:11,116 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:11,116 - DEBUG - response_closed.started
+2025-12-02 00:55:11,116 - DEBUG - response_closed.complete
+2025-12-02 00:55:11,117 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:11 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '530', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-7db85f8ff7-w9hqh', 'x-envoy-upstream-service-time': '545', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_d2cbb75edb6a45bc806c33b58ee4a39b', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f80af9b79a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:11,117 - DEBUG - request_id: req_d2cbb75edb6a45bc806c33b58ee4a39b
+2025-12-02 00:55:11,118 - INFO - Successfully generated transcription.
+2025-12-02 00:55:14,141 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:14,151 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:14,152 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:14,152 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:14,152 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:14,153 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:14,153 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:14,153 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:14,154 - DEBUG - Calling on_part_data with data[138:48734]
+2025-12-02 00:55:14,154 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:14,154 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:14,155 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:14,156 - INFO - Saved debug audio to debug_audio/1764617114155_audio.webm
+2025-12-02 00:55:14,157 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617114155_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-cf816af2-fcdd-4184-8ed2-fa37f9b4c75c', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:14,160 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:14,161 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:14,162 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:14,163 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:14,165 - DEBUG - send_request_body.complete
+2025-12-02 00:55:14,165 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:15,873 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:15 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'1270'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-874695b7b-pvbt6'), (b'x-envoy-upstream-service-time', b'1287'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_03821bbab5694fcd87ac96e7f966dd84'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f823ae869a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:15,874 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:15,874 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:15,875 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:15,876 - DEBUG - response_closed.started
+2025-12-02 00:55:15,876 - DEBUG - response_closed.complete
+2025-12-02 00:55:15,876 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:15 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '1270', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-874695b7b-pvbt6', 'x-envoy-upstream-service-time': '1287', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_03821bbab5694fcd87ac96e7f966dd84', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f823ae869a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:15,877 - DEBUG - request_id: req_03821bbab5694fcd87ac96e7f966dd84
+2025-12-02 00:55:15,877 - INFO - Successfully generated transcription.
+2025-12-02 00:55:18,898 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:18,898 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:18,898 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:18,899 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:18,899 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:18,899 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:18,900 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:18,900 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:18,901 - DEBUG - Calling on_part_data with data[138:48734]
+2025-12-02 00:55:18,901 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:18,901 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:18,902 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:18,903 - INFO - Saved debug audio to debug_audio/1764617118903_audio.webm
+2025-12-02 00:55:18,905 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617118903_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-754690f6-f83b-4db1-b4e7-e2cc556eb8d8', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:18,908 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:18,909 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:18,910 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:18,911 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:18,912 - DEBUG - send_request_body.complete
+2025-12-02 00:55:18,913 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:21,204 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:21 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'1126'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-6c8dbdb5fd-r95x2'), (b'x-envoy-upstream-service-time', b'1392'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_fb147614d0464c178fc522989dd4260e'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f84158b69a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:21,206 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:21,206 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:21,207 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:21,208 - DEBUG - response_closed.started
+2025-12-02 00:55:21,208 - DEBUG - response_closed.complete
+2025-12-02 00:55:21,209 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:21 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '1126', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-6c8dbdb5fd-r95x2', 'x-envoy-upstream-service-time': '1392', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_fb147614d0464c178fc522989dd4260e', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f84158b69a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:21,209 - DEBUG - request_id: req_fb147614d0464c178fc522989dd4260e
+2025-12-02 00:55:21,210 - INFO - Successfully generated transcription.
+2025-12-02 00:55:24,230 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:24,230 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:24,231 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:24,231 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:24,231 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:24,231 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:24,232 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:24,232 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:24,232 - DEBUG - Calling on_part_data with data[138:48734]
+2025-12-02 00:55:24,232 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:24,233 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:24,233 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:24,234 - INFO - Saved debug audio to debug_audio/1764617124234_audio.webm
+2025-12-02 00:55:24,235 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617124234_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-0d481add-43bf-4ab3-b702-f5bc8beac6a7', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:24,238 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:24,238 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:24,239 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:24,239 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:24,241 - DEBUG - send_request_body.complete
+2025-12-02 00:55:24,241 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:25,293 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:25 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'436'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-6dfd74d584-m5gtw'), (b'x-envoy-upstream-service-time', b'481'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_ed282e92a8b2411bb2a1b0a613828c28'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f862af319a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:25,294 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:25,296 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:25,296 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:25,297 - DEBUG - response_closed.started
+2025-12-02 00:55:25,297 - DEBUG - response_closed.complete
+2025-12-02 00:55:25,297 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:25 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '436', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-6dfd74d584-m5gtw', 'x-envoy-upstream-service-time': '481', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_ed282e92a8b2411bb2a1b0a613828c28', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f862af319a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:25,298 - DEBUG - request_id: req_ed282e92a8b2411bb2a1b0a613828c28
+2025-12-02 00:55:25,299 - INFO - Successfully generated transcription.
+2025-12-02 00:55:28,318 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:28,318 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:28,319 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:28,319 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:28,319 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:28,319 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:28,320 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:28,320 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:28,320 - DEBUG - Calling on_part_data with data[138:48734]
+2025-12-02 00:55:28,320 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:28,320 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:28,321 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:28,322 - INFO - Saved debug audio to debug_audio/1764617128321_audio.webm
+2025-12-02 00:55:28,324 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617128321_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-b785b32c-4b43-40d5-a502-9a12b123a36b', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:28,327 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:28,328 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:28,329 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:28,329 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:28,332 - DEBUG - send_request_body.complete
+2025-12-02 00:55:28,332 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:29,151 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:29 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'326'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-5b68b64c78-jlzd5'), (b'x-envoy-upstream-service-time', b'431'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_06ed97b3100c41c68b29f1774537a3ac'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f87c3c729a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:29,152 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:29,152 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:29,153 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:29,153 - DEBUG - response_closed.started
+2025-12-02 00:55:29,153 - DEBUG - response_closed.complete
+2025-12-02 00:55:29,153 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:29 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '326', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-5b68b64c78-jlzd5', 'x-envoy-upstream-service-time': '431', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_06ed97b3100c41c68b29f1774537a3ac', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f87c3c729a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:29,154 - DEBUG - request_id: req_06ed97b3100c41c68b29f1774537a3ac
+2025-12-02 00:55:29,155 - INFO - Successfully generated transcription.
+2025-12-02 00:55:32,175 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:32,175 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:32,176 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:32,176 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:32,176 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:32,177 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:32,177 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:32,177 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:32,178 - DEBUG - Calling on_part_data with data[138:47768]
+2025-12-02 00:55:32,178 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:32,179 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:32,180 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:32,180 - INFO - Saved debug audio to debug_audio/1764617132180_audio.webm
+2025-12-02 00:55:32,182 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617132180_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-0b5042e8-40fa-4440-9264-102204b8e7fe', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:32,185 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:32,185 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:32,186 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:32,187 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:32,188 - DEBUG - send_request_body.complete
+2025-12-02 00:55:32,189 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:32,909 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:32 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'338'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-7db85f8ff7-k2qqr'), (b'x-envoy-upstream-service-time', b'358'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_7911dd3e5966472f9dee564b7db5d7b6'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f8945aee9a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:32,911 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:32,911 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:32,912 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:32,912 - DEBUG - response_closed.started
+2025-12-02 00:55:32,913 - DEBUG - response_closed.complete
+2025-12-02 00:55:32,913 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:32 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '338', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-7db85f8ff7-k2qqr', 'x-envoy-upstream-service-time': '358', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_7911dd3e5966472f9dee564b7db5d7b6', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f8945aee9a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:32,914 - DEBUG - request_id: req_7911dd3e5966472f9dee564b7db5d7b6
+2025-12-02 00:55:32,915 - INFO - Successfully generated transcription.
+2025-12-02 00:55:35,935 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:35,935 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:35,936 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:35,936 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:35,936 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:35,936 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:35,936 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:35,937 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:35,937 - DEBUG - Calling on_part_data with data[138:47768]
+2025-12-02 00:55:35,937 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:35,937 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:35,938 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:35,939 - INFO - Saved debug audio to debug_audio/1764617135939_audio.webm
+2025-12-02 00:55:35,941 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617135939_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-1c4d717b-b6e8-451f-aea2-b33360ade8c0', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:35,943 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:35,944 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:35,945 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:35,945 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:35,947 - DEBUG - send_request_body.complete
+2025-12-02 00:55:35,947 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:36,760 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:36 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'417'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-6dfd74d584-p4gjb'), (b'x-envoy-upstream-service-time', b'439'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_41ba06c2fc2f45abafa4710cb484053a'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f8abc8319a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:36,762 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:36,762 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:36,763 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:36,763 - DEBUG - response_closed.started
+2025-12-02 00:55:36,764 - DEBUG - response_closed.complete
+2025-12-02 00:55:36,764 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:36 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '417', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-6dfd74d584-p4gjb', 'x-envoy-upstream-service-time': '439', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_41ba06c2fc2f45abafa4710cb484053a', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f8abc8319a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:36,765 - DEBUG - request_id: req_41ba06c2fc2f45abafa4710cb484053a
+2025-12-02 00:55:36,766 - INFO - Successfully generated transcription.
+2025-12-02 00:55:39,784 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:39,784 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:39,784 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:39,785 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:39,785 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:39,785 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:39,785 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:39,786 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:39,786 - DEBUG - Calling on_part_data with data[138:47768]
+2025-12-02 00:55:39,786 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:39,787 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:39,787 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:39,788 - INFO - Saved debug audio to debug_audio/1764617139788_audio.webm
+2025-12-02 00:55:39,789 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617139788_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-d35f0275-8534-4eb2-8523-602ef5582db2', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:39,792 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:39,793 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:39,794 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:39,794 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:39,796 - DEBUG - send_request_body.complete
+2025-12-02 00:55:39,796 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:40,551 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:40 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'329'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-6c8dbdb5fd-gc57h'), (b'x-envoy-upstream-service-time', b'346'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_fa644c3ab5434d04b4c5c2f04a5e8dd0'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f8c3de1c9a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:40,552 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:40,553 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:40,554 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:40,554 - DEBUG - response_closed.started
+2025-12-02 00:55:40,555 - DEBUG - response_closed.complete
+2025-12-02 00:55:40,555 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:40 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '329', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-6c8dbdb5fd-gc57h', 'x-envoy-upstream-service-time': '346', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_fa644c3ab5434d04b4c5c2f04a5e8dd0', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f8c3de1c9a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:40,556 - DEBUG - request_id: req_fa644c3ab5434d04b4c5c2f04a5e8dd0
+2025-12-02 00:55:40,557 - INFO - Successfully generated transcription.
+2025-12-02 00:55:43,576 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:43,576 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:43,576 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:43,576 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:43,576 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:43,577 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:43,577 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:43,577 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:43,577 - DEBUG - Calling on_part_data with data[138:48734]
+2025-12-02 00:55:43,578 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:43,578 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:43,579 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:43,579 - INFO - Saved debug audio to debug_audio/1764617143579_audio.webm
+2025-12-02 00:55:43,581 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617143579_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-fa54e3eb-a46b-4768-a859-26acb13ad51c', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:43,583 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:43,584 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:43,584 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:43,585 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:43,587 - DEBUG - send_request_body.complete
+2025-12-02 00:55:43,587 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:45,451 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:45 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'561'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-55bf486d65-fxzvm'), (b'x-envoy-upstream-service-time', b'810'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_bc960d775c2a4a7aa45f852def8e48b0'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f8db9a9a9a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:45,452 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:45,452 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:45,453 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:45,453 - DEBUG - response_closed.started
+2025-12-02 00:55:45,453 - DEBUG - response_closed.complete
+2025-12-02 00:55:45,454 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:45 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '561', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-55bf486d65-fxzvm', 'x-envoy-upstream-service-time': '810', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_bc960d775c2a4a7aa45f852def8e48b0', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f8db9a9a9a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:45,454 - DEBUG - request_id: req_bc960d775c2a4a7aa45f852def8e48b0
+2025-12-02 00:55:45,455 - INFO - Successfully generated transcription.
+2025-12-02 00:55:47,763 - DEBUG - Calling on_part_begin with no data
+2025-12-02 00:55:47,764 - DEBUG - Calling on_header_field with data[42:61]
+2025-12-02 00:55:47,764 - DEBUG - Calling on_header_value with data[63:108]
+2025-12-02 00:55:47,764 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:47,765 - DEBUG - Calling on_header_field with data[110:122]
+2025-12-02 00:55:47,765 - DEBUG - Calling on_header_value with data[124:134]
+2025-12-02 00:55:47,765 - DEBUG - Calling on_header_end with no data
+2025-12-02 00:55:47,765 - DEBUG - Calling on_headers_finished with no data
+2025-12-02 00:55:47,766 - DEBUG - Calling on_part_data with data[138:36176]
+2025-12-02 00:55:47,766 - DEBUG - Calling on_part_end with no data
+2025-12-02 00:55:47,767 - DEBUG - Calling on_end with no data
+2025-12-02 00:55:47,768 - INFO - Received audio file for transcription: audio.webm
+2025-12-02 00:55:47,769 - INFO - Saved debug audio to debug_audio/1764617147768_audio.webm
+2025-12-02 00:55:47,771 - DEBUG - Request options: {'method': 'post', 'url': '/audio/transcriptions', 'headers': {'Content-Type': 'multipart/form-data'}, 'files': [('file', SerializationIterator(index=0, iterator=SerializationIterator(index=0, iterator=<_io.BufferedReader name='debug_audio/1764617147768_audio.webm'>)))], 'idempotency_key': 'stainless-python-retry-aa8dc078-149c-42bf-86a3-4e874396b3b2', 'json_data': {'model': 'whisper-1'}}
+2025-12-02 00:55:47,775 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/audio/transcriptions
+2025-12-02 00:55:47,776 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:47,777 - DEBUG - send_request_headers.complete
+2025-12-02 00:55:47,778 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-12-02 00:55:47,781 - DEBUG - send_request_body.complete
+2025-12-02 00:55:47,781 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-12-02 00:55:49,460 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 01 Dec 2025 19:25:49 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'access-control-expose-headers', b'X-Request-ID'), (b'openai-organization', b'user-kr5u3whsljigk22gcwzian0c'), (b'openai-processing-ms', b'1194'), (b'openai-project', b'proj_U72mr17ODP7LpIgkhQQtRQum'), (b'openai-version', b'2020-10-01'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'via', b'envoy-router-6c545cc896-kpt5j'), (b'x-envoy-upstream-service-time', b'1220'), (b'x-ratelimit-limit-requests', b'500'), (b'x-ratelimit-remaining-requests', b'499'), (b'x-ratelimit-reset-requests', b'120ms'), (b'x-request-id', b'req_b72a3b453e5548a0863383eb336a93e8'), (b'x-openai-proxy-wasm', b'v0.1'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9a74f8f5c9609a75-NAG'), (b'Content-Encoding', b'gzip'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-12-02 00:55:49,461 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-12-02 00:55:49,462 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-12-02 00:55:49,463 - DEBUG - receive_response_body.complete
+2025-12-02 00:55:49,463 - DEBUG - response_closed.started
+2025-12-02 00:55:49,463 - DEBUG - response_closed.complete
+2025-12-02 00:55:49,463 - DEBUG - HTTP Response: POST https://api.openai.com/v1/audio/transcriptions "200 OK" Headers({'date': 'Mon, 01 Dec 2025 19:25:49 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-expose-headers': 'X-Request-ID', 'openai-organization': 'user-kr5u3whsljigk22gcwzian0c', 'openai-processing-ms': '1194', 'openai-project': 'proj_U72mr17ODP7LpIgkhQQtRQum', 'openai-version': '2020-10-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'via': 'envoy-router-6c545cc896-kpt5j', 'x-envoy-upstream-service-time': '1220', 'x-ratelimit-limit-requests': '500', 'x-ratelimit-remaining-requests': '499', 'x-ratelimit-reset-requests': '120ms', 'x-request-id': 'req_b72a3b453e5548a0863383eb336a93e8', 'x-openai-proxy-wasm': 'v0.1', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'server': 'cloudflare', 'cf-ray': '9a74f8f5c9609a75-NAG', 'content-encoding': 'gzip', 'alt-svc': 'h3=":443"; ma=86400'})
+2025-12-02 00:55:49,464 - DEBUG - request_id: req_b72a3b453e5548a0863383eb336a93e8
+2025-12-02 00:55:49,465 - INFO - Successfully generated transcription.
